@@ -7,7 +7,7 @@
 [![Latest release](https://img.shields.io/github/v/release/epifive/referzen?style=flat-square&label=release&color=4f5bd5)](https://github.com/epifive/referzen/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/epifive/referzen?style=flat-square&color=b5791b)](https://github.com/epifive/referzen/stargazers)
 
-**[Docs & guide on epifive.com](https://www.epifive.com/blog/referzen-open-source-affiliate-software?utm_source=github&utm_medium=readme&utm_campaign=referzen)** · **[Live demo](https://referzen-demo.vercel.app)** · **[Download the latest release](https://github.com/epifive/referzen/releases/latest)**
+**[Docs & guide on epifive.com](https://www.epifive.com/blog/referzen-open-source-affiliate-software?utm_source=github&utm_medium=readme&utm_campaign=referzen)** · **[Live demo](https://referzen-demo.epifive.com)** · **[Download the latest release](https://github.com/epifive/referzen/releases/latest)**
 
 **Open-source affiliate and referral program software — as a self-hosted SaaS.** Merchants create
 referral programs for their SaaS product or online store, affiliates get a branded portal, and
@@ -15,8 +15,8 @@ sales are tracked from Stripe, WooCommerce, Shopify, a generic webhook or the RE
 Next.js 16, React 19 and Tailwind CSS 4. Runs on a VPS, Docker, cPanel (Node.js) or Vercel, with
 MySQL/MariaDB or a zero-setup SQLite database.
 
-**Live demo:** https://referzen-demo.vercel.app — merchant/admin login `demo@referzen.app` /
-`demo12345`; affiliate portal https://referzen-demo.vercel.app/a/northwind with
+**Live demo:** https://referzen-demo.epifive.com — merchant/admin login `demo@referzen.app` /
+`demo12345`; affiliate portal https://referzen-demo.epifive.com/a/northwind with
 `partner@referzen.app` / `demo12345` (data resets regularly).
 
 ![Affiliate portal](marketing/final/screenshots/04-affiliate-portal.jpg)
